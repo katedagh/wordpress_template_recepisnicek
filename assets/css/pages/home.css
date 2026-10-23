@@ -54,7 +54,7 @@
         
 .journal-post:hover {
     transform: scale(1.05);
-    background-color: rgba(146, 146, 146, 0.1);
+    background-color: #f0cfa038;
     border-radius: 10px;  
 }
         
