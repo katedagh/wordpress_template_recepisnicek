@@ -15,6 +15,8 @@
 
 <header class="site-header">
 
+<div id="falling-items" class="falling-items"></div>
+
     <div class="header">
 
         <!-- DYNAMIC LOGO -->

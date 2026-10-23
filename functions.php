@@ -3,11 +3,11 @@
 function recepisnicek_styles() {
     $css = get_template_directory_uri() . '/assets/css/';
 
-    // --- Base (vždy) ---
+    // --- Base ---
     wp_enqueue_style('recepis-base', $css . 'base/base.css', [], filemtime(get_template_directory() . '/assets/css/base/base.css'));
     wp_enqueue_style('recepis-typography', $css . 'base/typography.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/base/typography.css'));
 
-    // --- Layout (většinou všude) ---
+    // --- Layout ---
     wp_enqueue_style('recepis-header', $css . 'layout/header.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/layout/header.css'));
     wp_enqueue_style('recepis-navigation', $css . 'layout/navigation.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/layout/navigation.css'));
     wp_enqueue_style('recepis-footer', $css . 'layout/footer.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/layout/footer.css'));
@@ -20,6 +20,9 @@ function recepisnicek_styles() {
         wp_enqueue_style('recepis-pagination', $css . 'components/pagination.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/components/pagination.css'));
     }
         wp_enqueue_style('recepis-cookies', $css . 'components/cookies.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/components/cookies.css'));
+
+        wp_enqueue_style('recepis-animations', $css . 'components/animations.css', ['recepis-base'], filemtime(get_template_directory() . '/assets/css/components/animations.css'));
+
 
 
     // --- Pages ---
@@ -86,6 +89,14 @@ function recepisnicek_scripts() {
         $js . 'navigation.js',
         [],
         filemtime(get_template_directory() . '/assets/js/navigation.js'),
+        true
+    );
+
+     wp_enqueue_script(
+        'recepis-animations',
+        $js . 'animations.js',
+        [],
+        filemtime(get_template_directory() . '/assets/js/animations.js'),
         true
     );
 }

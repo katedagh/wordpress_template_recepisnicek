@@ -9,6 +9,7 @@
     background-color: var(--secondary);
     border-radius: 12px;
     box-shadow: 2.3px 2.7px 8.5px 1.3px #ababab;
+    z-index: 10;
 }
 
 #journal-left {
@@ -20,6 +21,7 @@
     border-radius: 8px;
     margin-right: 4px;
     outline: 5px solid var(--tertiary);
+
 }
                 
 #journal-left .title-sm{
@@ -37,6 +39,7 @@
     border-radius: 8px;
     margin-left: 4px;
     outline: 5px solid var(--tertiary);
+   
 }
         
 #journal-left a.post-link:nth-child(3) .journal-post,

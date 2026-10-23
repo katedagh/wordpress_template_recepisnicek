@@ -1,0 +1,27 @@
+.falling-items {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  inset: 0;
+  top: -10px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+ 
+}
+
+.falling-item {
+  position: absolute;
+  top: -50px;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  to {
+    transform: translateY(calc(100vh + 100px)) rotate(360deg);
+  }
+}
