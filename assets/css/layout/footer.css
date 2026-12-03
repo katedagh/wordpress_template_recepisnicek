@@ -2,6 +2,7 @@ footer {
     display: flex;
     flex-direction: column;
     margin-top: 30px;
+    padding-top: 50px;
     background-color: var(--secondary);
 }
 
@@ -11,14 +12,23 @@ footer {
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    justify-content: center;
-    align-items: center;
+    justify-content: center; 
 }
 
  .footer-nav-align {
     display: flex;
     flex-direction: column;
     align-items: center;
+ }
+  .footer-nav-align p {
+    margin-top: 20px;
+ }
+
+ .footer-nav-align nav ul {
+    margin: 0;
+    padding-left: 0;
+    padding-bottom: 20px;
+    
  }
 
 footer li {
@@ -51,7 +61,6 @@ a.text-sm:hover {
 .footer-icons {
     display: inline-flex;
     align-items: center;
-    margin-bottom: 10px;
 }
 
 .footer-icons a {
