@@ -3,6 +3,10 @@
 A custom WordPress classic theme built with PHP, HTML, CSS and JavaScript.
 [Live Website](https://www.recepisnicek.cz/)
 
+## Preview
+
+![Náhled webové stránky](screenshot.png)
+
 
 ## About the Project
 
